@@ -1,0 +1,12 @@
+[registries.freesynergy]
+index = "https://github.com/FreeSynergy-Net/fs-crates"
+
+[patch.freesynergy]
+fs-core-value = { git = "https://github.com/FreeSynergy-Net/fs-core-registry", rev = "d17fbc62628d60e324f668cc704035f4ab375ca7" }
+fs-core-time = { git = "https://github.com/FreeSynergy-Net/fs-core-registry", rev = "d17fbc62628d60e324f668cc704035f4ab375ca7" }
+fs-core-command = { git = "https://github.com/FreeSynergy-Net/fs-core-registry", rev = "d17fbc62628d60e324f668cc704035f4ab375ca7" }
+fs-core-code = { git = "https://github.com/FreeSynergy-Net/fs-core-registry", rev = "d17fbc62628d60e324f668cc704035f4ab375ca7" }
+fs-core-format = { git = "https://github.com/FreeSynergy-Net/fs-core-format", rev = "74103ef53ca4f15b2ce5c81836598cde84639eaa" }
+fs-format-synonyms = { git = "https://github.com/FreeSynergy-Net/fs-format-synonyms", rev = "63e9a46d0e42a2912fe9ff25dd4dc646ca95dd7d" }
+fs-format-target = { git = "https://github.com/FreeSynergy-Net/fs-format-target", rev = "8fe875e8721642275e06e0f8b087e50bbee9e3a8" }
+fs-format-command-line = { git = "https://github.com/FreeSynergy-Net/fs-format-command-line", rev = "ea367118645fe77ff1d7b1279f0c498d9004bfc9" }
