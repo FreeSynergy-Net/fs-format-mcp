@@ -9,8 +9,8 @@
 use std::collections::HashSet;
 
 use fs_core_command::{Command, Mode, Param, ParamName, Target, WorkflowName};
-use fs_format_synonyms::command_word;
 use fs_core_value::{CheckedName, ModuleName, ObjectId};
+use fs_format_synonyms::command_word;
 
 use crate::arguments::{Argument, Members};
 use crate::error::{McpError, Problem};

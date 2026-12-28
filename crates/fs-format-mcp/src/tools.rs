@@ -6,8 +6,8 @@ use std::collections::HashSet;
 use std::fmt;
 
 use fs_core_command::Target;
-use fs_format_synonyms::command_word;
 use fs_core_value::{CheckedName, CommandWord, ModuleName};
+use fs_format_synonyms::command_word;
 
 /// The words a host lists as MCP tools.
 #[derive(Clone, Debug, Default, PartialEq, Eq)]

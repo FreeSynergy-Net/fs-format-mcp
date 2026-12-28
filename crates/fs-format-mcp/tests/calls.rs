@@ -3,9 +3,9 @@
 //! Pattern: Conformance rows (the surfaces-mcp-call and surfaces-list-mcp-call rows of the format side).
 
 use fs_core_command::{Command, Mode, Param, ParamList, ParamName, encode};
+use fs_core_value::{CheckedName, CommandWord, ModuleName};
 use fs_format_command_line::parse as command_line;
 use fs_format_mcp::{ARGUMENTS_MAX, McpError, Problem, Tools, read_tool_call};
-use fs_core_value::{CheckedName, CommandWord, ModuleName};
 
 fn tools() -> Tools {
     let word = |m: &str, w: &str| {
