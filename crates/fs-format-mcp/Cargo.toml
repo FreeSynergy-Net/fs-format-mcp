@@ -1,0 +1,26 @@
+[package]
+name = "fs-format-mcp"
+description = "The MCP tool call as a notation of the one command: a tool name and a JSON object of text and list arguments give the one Command"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+publish.workspace = true
+readme = "README.md"
+
+[dependencies]
+fs-core-command.workspace = true
+fs-format-synonyms.workspace = true
+fs-core-value.workspace = true
+# Foreign crates, used unchanged: `serde_json` reads the arguments (a tolerant reader would hide a duplicate member, so the
+# members are collected in order by our own visitor), `serde` names the visitor.
+serde = "1"
+serde_json = "1"
+
+[dev-dependencies]
+fs-format-command-line.workspace = true
+
+[lints]
+workspace = true
