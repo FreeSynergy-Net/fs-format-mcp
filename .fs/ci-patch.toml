@@ -1,0 +1,6 @@
+# CI patch by sha (branch only, NEVER on a landing head): fs-core-format 0.1.0 is not indexed yet, so the chain is patched by git.
+[patch.freesynergy]
+fs-core-format = { git = "https://github.com/FreeSynergy-Net/fs-core-format", rev = "6f52961fd1187a9b544e5880efe5cf0957b9d8b5" }
+fs-format-synonyms = { git = "https://github.com/FreeSynergy-Net/fs-format-synonyms", rev = "cea16a1280e8dc56941f477c6dca5679272e3383" }
+fs-format-target = { git = "https://github.com/FreeSynergy-Net/fs-format-target", rev = "ca46802fdf02549a3f1bbc5fc73ebd486b85d3c8" }
+fs-format-command-line = { git = "https://github.com/FreeSynergy-Net/fs-format-command-line", rev = "6573bd3d22ed64c1d837c4f85e7505c0b574a99d" }
